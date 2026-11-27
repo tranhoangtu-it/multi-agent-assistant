@@ -1,6 +1,16 @@
 # Multi-Agent Business Assistant
 
-A portfolio project demonstrating a **lightweight multi-agent AI system** built from scratch using the raw OpenAI API — no CrewAI, no AutoGen, no LangChain.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
+[![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](app.py)
+[![Zero Framework](https://img.shields.io/badge/LLM-Raw%20OpenAI%20Async%20SDK-000)](agents/base_agent.py)
+
+A lightweight **3-agent sequential pipeline** (`ResearchAgent -> AnalystAgent -> WriterAgent`) built directly on async OpenAI API calls without heavy orchestration frameworks.
+
+```bash
+git clone https://github.com/tranhoangtu-it/multi-agent-assistant.git && cd multi-agent-assistant
+pip install -r requirements.txt && streamlit run app.py
+```
 
 ---
 
