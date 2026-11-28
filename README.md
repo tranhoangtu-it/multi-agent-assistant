@@ -7,6 +7,10 @@
 
 A lightweight **3-agent sequential pipeline** (`ResearchAgent -> AnalystAgent -> WriterAgent`) built directly on async OpenAI API calls without heavy orchestration frameworks.
 
+<p align="center">
+  <img src="assets/quickstart-demo.svg" alt="multi-agent-assistant quickstart demo" width="820" />
+</p>
+
 ```bash
 git clone https://github.com/tranhoangtu-it/multi-agent-assistant.git && cd multi-agent-assistant
 pip install -r requirements.txt && streamlit run app.py
